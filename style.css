@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap');
+
+.headerLogoContainer{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+.headerLogo{
+    width: 240px;
+    height: auto;
+    display: block;
+}
+
+.headerText{
+    font-size: 1.6rem;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+.container{
+    position: relative;
+}
+#bgVideo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    font-family: 'Ubuntu', sans-serif;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+
+nav ul li{
+    padding: 0 12px;
+}
+
+.brand img{
+    width: 44px;
+    padding: 0 8px;
+}
+.brandText{
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    vertical-align: middle;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.container{
+    min-height: 72vh;
+    background-color: transparent;
+    color: white;
+   font-family: 'Varela Round', sans-serif;
+   display: flex;
+   margin: 23px auto;
+   width: 70%;
+   border-radius: 12px;
+   padding: 34px;
+   border: 2px solid rgba(255,255,255,0.5);
+   overflow: hidden;
+}
+
+.bottom{
+    position: sticky;
+    bottom: 0;
+    height: 160px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+}
+
+@media only screen and (max-width: 768px) {
+    .bottom{
+        height: auto;
+        padding: 12px 0;
+    }
+}
+#progressContainer{
+    position: relative;
+    width: 80vw;
+}
+
+.songItemPlay, .masterPlay, .masterControl{
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.masterPlay{
+    font-size: 2rem;
+    color: white;
+}
+
+.masterControl{
+    font-size: 1.8rem;
+    color: white;
+}
+#myProgressBar{
+    width: 100%; 
+    cursor: pointer;
+}
+
+
+
+#gif{
+    position: absolute;
+    top: -22px;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.2s, left 0.2s;
+    pointer-events: none;
+}
+
+.icons{
+    margin-top: 14px; 
+}
+.icons i{
+    cursor: pointer;
+}
+
+.timeInfo{
+    margin-top: 6px;
+    font-size: 0.9rem;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.songItemContainer{
+    margin-top: 74px;
+}
+
+.songItem{
+    height: 50px;
+    display: flex;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    align-items: center;
+    border-radius: 34px;
+    cursor: pointer;
+    padding: 0 16px;
+}
+
+.songItem img{
+    width: 43px;
+    height: 43px;
+    margin: 0 12px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.songItemPlay{
+    margin-right: 12px;
+    font-size: 1.4rem;
+    color: #000;
+    cursor: pointer;
+    background: rgba(255,255,255,0.0);
+    border: 1px solid transparent;
+}
+
+.songItemPlayLeft{
+    margin-right: 8px;
+}
+
+
+.timestamp{
+    margin: 0 12px;
+    margin-left: auto;
+    font-weight: 500;
+}
+.controlsRow{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.songItemPlay{
+    margin-right: 12px;
+    font-size: 1.2rem;
+    color: black;
+    cursor: pointer;
+}
+
+
+
+.songInfo{
+    position: absolute;
+    left: 10vw;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.songInfo img{
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+/* responsive adjustments */
+@media only screen and (max-width: 1100px) {
+    .container{
+        width: 90%;
+        padding: 24px;
+    }
+    .headerLogo{
+        width: 180px;
+    }
+    .headerText{
+        font-size: 1.4rem;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    nav ul{
+        flex-direction: column;
+        height: auto;
+    }
+    nav ul li{
+        padding: 8px;
+    }
+    .container{
+        flex-direction: column;
+        margin: 12px auto;
+        padding: 16px;
+        width: 95%;
+    }
+    .headerLogo{
+        width: 140px;
+        margin-bottom: 12px;
+    }
+    .headerText{
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    .songItem{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 8px;
+    }
+    .songItem img{
+        width: 36px;
+        height: 36px;
+        margin: 0 8px;
+    }
+    .songItemPlay{
+        font-size: 1.2rem;
+    }
+    .timestamp{
+        font-size: 0.8rem;
+    }
+    .controlsRow{
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    #progressContainer{
+        width: 90vw;
+    }
+    .timeInfo{
+        font-size: 0.8rem;
+    }
+    .songInfo{
+        left: 5vw;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .headerLogo{
+        width: 100px;
+    }
+    .headerText{
+        font-size: 1rem;
+    }
+    .songItem img{
+        width: 30px;
+        height: 30px;
+    }
+    .songItemPlay{
+        margin-right: 6px;
+        font-size: 1rem;
+    }
+    .timestamp{
+        font-size: 0.7rem;
+    }
+    .masterControl, .masterPlay{
+        font-size: 1.4rem;
+    }
+}
