@@ -118,7 +118,3 @@ GitHub:
 [https://github.com/Ankit-kumar516](https://github.com/Ankit-kumar516)
 
 ---
-* Make your **README look 10× more professional**
-* Add **badges (HTML CSS JS badges)**
-* Add **live demo with GitHub Pages**
-* Make your project look **like a senior developer project** on GitHub.
